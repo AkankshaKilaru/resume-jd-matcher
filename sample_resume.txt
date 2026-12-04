@@ -1,0 +1,15 @@
+AKASH REDDY
+Junior Python Developer | Hyderabad
+
+SUMMARY
+Computer Science graduate interested in backend development and applied AI.
+
+SKILLS
+Python, SQL, FastAPI, REST APIs, Git, GitHub, MongoDB, React, JavaScript, Pandas.
+
+PROJECTS
+Resume Screening Tool: Built a Python application using NLP and TF-IDF to compare resume text with role requirements. Exposed results through a REST API.
+Expense Tracker: Developed a React dashboard and Python API integration, with MongoDB for storing expense records.
+
+EDUCATION
+B.Tech Computer Science, 2022-2026

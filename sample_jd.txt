@@ -1,0 +1,13 @@
+Junior AI Application Developer
+
+Requirements:
+- Strong Python programming skills
+- Experience with REST APIs and FastAPI
+- Knowledge of SQL and PostgreSQL
+- Understanding of machine learning and NLP
+- Familiarity with LLMs, RAG, LangChain, and vector databases
+- Git and Docker experience
+- Good communication skills
+
+Responsibilities:
+Build and maintain backend services, integrate AI capabilities, test APIs, and collaborate with product teams.
