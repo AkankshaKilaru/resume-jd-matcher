@@ -42,7 +42,7 @@ The score is a **skill mention coverage score**, not a prediction of job perform
 The skill dictionary is in `app.py` under `SKILL_ALIASES`. Extend it for a specific role or domain. Scanned PDFs require OCR outside this v1; the app detects very short/no-text extraction and explains the issue rather than silently scoring an empty document.
 
 ## Test cases
-Use the files in `sample_data/` and the JD in `sample_data/sample_jd.txt`.
+Use `sample_resume.txt` and `sample_jd.txt` from the repository's root folder.
 - Normal run: `sample_resume.txt` + sample JD. Expect a non-zero score, matched skills, and missing skills.
 - Empty JD: click Analyze with no JD; expect validation message.
 - Empty file: upload an empty TXT file; expect validation message.
